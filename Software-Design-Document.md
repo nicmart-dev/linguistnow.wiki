@@ -1,13 +1,3 @@
-## Table of Contents
-
-1. [What is a Software Design Document](#what-is-a-software-design-document)
-2. [When to Create a Software Design Document](#when-to-create-a-software-design-document)
-3. [How to Create a Software Design Document](#how-to-create-a-software-design-document)
-4. [What Should be Included](#what-should-be-included)
-5. [SDD Best Practices](#sdd-best-practices)
-6. [External Resources](#external-resources)
-
-
 # What is a Software Design Document
 
 A Software Design Document describes how a software product is built. The key components of that design include the data, structure of the code, design patterns used, communications and usage patterns.
