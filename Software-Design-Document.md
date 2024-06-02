@@ -25,13 +25,11 @@ A SDD should be created for ALL features and some Stories.
 
 # How to Create a Software Design Document
 
-Generally, an SDD is created by adding a page to the wiki under Architecture & Design
+Generally, an SDD is created by adding a page to the wiki
 For enhancements to existing functionality, the SDD for a feature may be represented by changes to an existing SDD. This is often the case with XS features which are more frequently independent, minor enhancements to existing functionality. The wiki should be used to draft the SDD. 
 If the feature obsoletes a previous SDD, that SDD should also be updated to indicate the change.
 
 A link must be added in the relevant story. Prefer link to be in the Description but links section is also ok.
-
-After the Feature or Story is implemented, the Architecture & Design section should be updated to reflect the current state of the product. In many cases, the original SDD on the wiki is sufficient. The collection of design documents on the wiki represents the detailed design documentation for the product and should be kept up to date.
 
 
 # What Should be Included
