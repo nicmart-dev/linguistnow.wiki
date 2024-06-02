@@ -1,4 +1,7 @@
-Considering the limited time, to minimize risk, I went with `@react-oauth/google`, which suits the React application I am building, preferring a simpler, more streamlined approach to OAuth integration.
+### Overview
+This design outlines how Google Authentication is integrated into a React application using the `@react-oauth/google` package.
+
+Considering the limited time, to minimize risk, `@react-oauth/google` was implemented, preferring a simpler, more streamlined approach to OAuth integration which suits React application.
 
 <details>
   <summary>Show Pros/Cons</summary>
@@ -36,3 +39,50 @@ For Complex Requirements: If your project involves more complex authentication s
 Ultimately, the best choice depends on your project's specific needs, your team's familiarity with the libraries, and your preferences regarding customization and flexibility. If you prioritize ease of use and React-specific integrations, `@react-oauth/google` may be a better fit. If you require more control and flexibility, especially for non-React components or complex authentication scenarios, `google-auth-library` may be the preferred option.
 
 </details>
+
+### Components
+
+1. **App Component**
+2. **Login Component**
+
+### App Component
+
+**Responsibilities:**
+- Manage authentication state.
+- Redirect users based on authentication status.
+- Protect routes that require authentication.
+
+**Implementation Summary:**
+- Uses `GoogleOAuthProvider` to wrap the app.
+- Checks for an existing token in `localStorage` to set initial authentication state.
+- Uses a `PrivateRoute` component to protect sensitive routes and handle redirection.
+
+### Login Component
+
+**Responsibilities:**
+- Render the Google sign-in button.
+- Handle successful and failed sign-in attempts.
+- Store authentication tokens securely.
+- Update global authentication state.
+
+**Implementation Summary:**
+- Uses `GoogleLogin` from `@react-oauth/google` for the sign-in process.
+- On successful login, stores the token and updates the authentication state.
+- Redirects the user to the dashboard upon successful sign-in.
+
+### Workflow
+
+1. **Initialization**: The `App` component initializes the authentication state by checking for a token in `localStorage`.
+2. **Login Flow**: The `Login` component handles the Google sign-in process and updates the authentication state.
+3. **Route Protection**: `PrivateRoute` ensures that only authenticated users can access certain routes.
+4. **Redirection**: Authenticated users are redirected to the dashboard.
+
+### Security Considerations
+
+- **Token Storage**: Tokens are stored in `localStorage`; consider more secure storage mechanisms as needed.
+- **Scope Management**: Request only necessary OAuth scopes to minimize risk.
+
+### Conclusion
+
+This design provides a concise approach to handling Google Authentication in a React application, ensuring secure and effective authentication flows with state management and route protection.
+
