@@ -1,0 +1,1 @@
+Please store under this page per https://github.com/nicmart-dev/linguistnow/wiki/Software-Design-Document
