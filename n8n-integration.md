@@ -6,25 +6,35 @@
    - N8N will be used to automate the process of checking linguists' availability by integrating with their Google Calendars.
    - This integration will allow LinguistNow to streamline the scheduling process and ensure efficient allocation of translation tasks.
 
-**3. Integration Steps:**
-   - **Step 1: Setting up N8N:**
-     - Install and configure n8n on a server or cloud platform.
-     - Set up the necessary credentials for accessing Google Calendar APIs.
+**3. n8n workflow configuration:**
 
-   - **Step 2: Creating N8N Workflow:**
-     - Create a new workflow in n8n.
-     - Add a Webhook trigger node to listen for incoming requests from the LinguistNow application.
-     - Configure the Webhook node to accept POST requests and parse the payload containing calendar IDs.
+***Webhook Trigger:***
 
-   - **Step 3: Fetching Calendar Events:**
-     - Use Google Calendar nodes to fetch events from the selected calendars.
-     - Filter the events based on the linguist's availability criteria, such as date and time.
+Configure a Webhook node to trigger the workflow.
+This node will receive the list of calendar IDs and access token as inputs.
 
-   - **Step 4: Sending Notification:**
-     - If available, send a notification or response back to the LinguistNow application indicating the linguist's availability.
-     - Include relevant details such as the linguist's name, available time slots, and any additional instructions.
+***HTTP Request to Google Calendar API:***
 
-**4. Payload Structure:**
-   - The payload sent from LinguistNow to n8n should include the following information:
-     - Array of calendar IDs representing the selected calendars for a linguist.
-     - Access token of given user
+Add an HTTP Request node.
+Use the received access token in the Authorization header.
+Configure the URL to call the Google Calendar API to fetch events for the combined calendars over the next 3 months.
+Specify the appropriate endpoint to fetch events.
+
+***Data Processing:***
+
+If necessary, add nodes to process and manipulate the data received from the Google Calendar API.
+For example, you might want to filter events, extract relevant information, or aggregate data.
+
+***Availability Calculation:***
+
+Use Function nodes or existing nodes to calculate user availability based on the fetched events.
+Determine available time slots by analyzing event timings and durations.
+Consider the availability of each user across the combined calendars.
+
+***Notification or Output:***
+
+Finally, send notifications or generate output based on the calculated availability.
+You can use various nodes to send notifications via email, Slack, or other channels.
+Alternatively, you can output the availability data to a database or external system for further processing or display.
+
+Ensure that you handle errors gracefully and include appropriate error handling nodes or mechanisms at each step of the workflow. Additionally, consider security measures such as securely storing and handling access tokens and sensitive data.
