@@ -13,46 +13,56 @@ Latest version was downloaded from n8n UI to repo under `n8n\Determine_Google_Ca
 ## Webhook Trigger
 Configure a Webhook node to trigger the workflow. This node will receive the list of calendar IDs and access token as inputs.
 
-## Availability Calculation
-Use Function nodes or existing nodes to calculate user availability based on the fetched events. Determine available time slots by analyzing event timings and durations. Consider the availability of each user across the combined calendars.
+## Availability Calculation and Output
+Workflow returns as output a single boolean, true if given user is available, or false otherwise, based on variables that are pre-defined and functions whereby: 
+* Availability is checked starting from next day + 1 week, 
+* Timezone set to "America/Los_Angeles", 
+* allowed working hours as 8 to 6pm in that timezone, and 
+* working a minimum of 8h a day (excluding weekends)
 
-### Stringify calendar list
+Note: In the future, several or all of them could be removed and instead passed on to webhook from the app Express server for better UX.
+
+### Action nodes:
+
+Nodes are executed in order stated below for separation of concerns.
+<details>
+  <summary>Click to show them</summary>
+  
+  #### Stringify calendar list
 
 This node takes the input items and adds a new field called 'parsedCalendarIds' to the JSON of each one. It parses the list of calendar IDs received from the previous node and converts them into an array of objects with an 'id' property. The resulting array is then stringified and added to the 'parsedCalendarIds' property of the input JSON.
-
-
-### Return free time slots
-
-This node calculates the free time slots based on the combined availability received from the previous node. It finds the gaps between busy times and returns them as free slots.
-
-### Check when busy
+#### Check when busy
 
 This node sends an HTTP POST request to the Google Calendar API to check when the specified calendars are busy within the defined time window. It uses the time window and calendar IDs obtained from previous nodes to construct the request body.
 
-### List when busy across all calendars
+#### Return free time slots
 
-This node aggregates the busy slots across all calendars received from the previous node. It combines the busy slots into a single array and sorts them by start time.
+This node calculates the free time slots based on the combined availability received from the previous node. It finds the gaps between busy times and returns them as free slots.
 
-
-### Exclude weekend
+#### Exclude weekend
 
 This node filters out weekend slots from the list of free slots received from the previous node. It ensures that only weekdays are considered for scheduling.
 
+#### List when busy across all calendars
 
-### Exclude non-working hours
+This node aggregates the busy slots across all calendars received from the previous node. It combines the busy slots into a single array and sorts them by start time.
+
+#### Exclude non-working hours
 
 This node removes non-working hours from the free slots received from the previous node. It adjusts the slots to exclude times outside the defined working hours.
 
+#### Ensure at least 8h free each day
 
-### Ensure at least 8h free each day
+This node checks if each day has at least 8 hours of free time.
+</details>
 
-This node checks if each day has at least 8 hours of free time. It calculates the working hours for each day based on the input slots and compares them against the minimum required hours.
 
+### Variables defined and used by the above nodes.
+Those variables are used by the action nodes previously defined. 
 
-### Define variables
-Those variables are used by _HTTP request_, and _Code_ nodes. In the future, several or all of them could be passed on to webhook from the app Express server for better UX.
-
-#### Set Time Window
+<details>
+  <summary>Click to show the variables defined</summary>
+  #### Set Time Window
 
 This node defines the time window to look for free slots. It sets the 'timeMin' and 'timeMax' parameters based on the current date and time window specified in the configuration.
 
@@ -67,6 +77,5 @@ This node sets the local timezone for date/time conversions. It ensures that dat
 #### Set Working Hours
 
 This node sets the working hours start and end times. It defines the start and end times of the working hours to be considered for scheduling.
-
-## Notification or Output
-Finally, send notifications or generate output based on the calculated availability.
+  
+</details>
