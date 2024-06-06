@@ -16,9 +16,12 @@ Configure a Webhook node to trigger the workflow. This node will receive the lis
 ## Availability Calculation and Output
 Workflow returns as output a single boolean, true if given user is available, or false otherwise, based on variables that are pre-defined and functions whereby: 
 * Availability is checked starting from next day + 1 week, 
-* Timezone set to "America/Los_Angeles", 
-* allowed working hours as 8 to 6pm in that timezone, and 
-* working a minimum of 8h a day (excluding weekends)
+* User needs to be available a minimum of 8h a day in each working day, during working hours
+  * Working days defined as Mon-Fri
+  * Timezone set to "America/Los_Angeles", 
+  * Working hours as 8 to 6pm in that timezone
+
+
 
 Note: In the future, several or all of them could be removed and instead passed on to webhook from the app Express server for better UX.
 
