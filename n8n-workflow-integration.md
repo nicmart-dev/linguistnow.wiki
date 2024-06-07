@@ -1,13 +1,11 @@
 # 1. Introduction
 The purpose of this document is to outline the integration of n8n, an open-source workflow automation tool, into the LinguistNow application.
 
-<details>
-  <summary>Why n8n?</summary>
- Even though the current implementation relies on making HTTP request and running JS code, which could be managed in Node.js Express server, I want to show it is possible to easily extend this to many other services (eg. [using their existing template to suggest meeting slot using AI, or many building blocks to connect to one of the 500+ apps and services they support) following a more no-code approach.
-</details>
+## Why n8n?
+Even though the current implementation relies on making HTTP request and running JS code, which could be managed in Node.js Express server, I want to show it is possible to easily extend this to many other services (eg. using their existing template to [suggest meeting slot using AI](https://n8n.io/workflows/1953-suggest-meeting-slots-using-ai/), or many building blocks to connect to one of the 500+ apps and services they support) following a more no-code approach.
 
 # 2. Overview
-N8N will be used to automate the process of checking linguists' availability by integrating with their Google Calendars. This integration will allow LinguistNow to streamline the scheduling process and ensure efficient allocation of translation tasks.
+N8N is used to automate the process of checking linguists' availability by integrating with their Google Calendars. This integration allows LinguistNow to streamline the scheduling process and ensure efficient allocation of translation tasks.
 
 # 3. n8n Workflow Configuration
 
