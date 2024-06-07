@@ -32,7 +32,7 @@ A simple structure was retained to store the data with appropriate [field types]
 * Role a `Single select`, and 
 * all 3 others `Long text`.
 
-<img width="476" alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/3fc40dd9-b868-45bb-89c9-30998d2282fb">
+<img alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/3fc40dd9-b868-45bb-89c9-30998d2282fb">
 
 
 ### Airtable environment
