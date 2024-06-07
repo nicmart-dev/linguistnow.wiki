@@ -68,7 +68,8 @@ Those variables are used by the action nodes previously defined.
 
 <details>
   <summary>Click to show the variables defined</summary>
-  #### Set Time Window
+
+#### Set Time Window
 
 This node defines the time window to look for free slots. It sets the 'timeMin' and 'timeMax' parameters based on the current date and time window specified in the configuration.
 
