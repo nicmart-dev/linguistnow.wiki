@@ -18,12 +18,12 @@ Configure a Webhook node to trigger the workflow. This node will receive the lis
 
 ## Availability Calculation and Output
 Workflow returns as output a single boolean, true if given user is available, or false otherwise, based on variables that are pre-defined and functions whereby: 
-* Availability is checked starting from next day + 1 week, 
+* Time window set from next day + 1 week
+* Excluded busy slots during that time returned using Google Calendar `freeBusy` [API](https://developers.google.com/calendar/api/v3/reference/freebusy/query)
 * User needs to be available a minimum of 8h a day in each working day, during working hours
   * Working days defined as Mon-Fri
   * Timezone set to "America/Los_Angeles", 
   * Working hours as 8 to 6pm in that timezone
-
 
 
 Note: In the future, several or all of them could be removed and instead passed on to webhook from the app Express server for better UX.
@@ -39,7 +39,7 @@ Nodes are executed in order stated below for separation of concerns.
 This node takes the input items and adds a new field called 'parsedCalendarIds' to the JSON of each one. It parses the list of calendar IDs received from the previous node and converts them into an array of objects with an 'id' property. The resulting array is then stringified and added to the 'parsedCalendarIds' property of the input JSON.
 #### Check when busy
 
-This node sends an HTTP POST request to the Google Calendar API to check when the specified calendars are busy within the defined time window. It uses the time window and calendar IDs obtained from previous nodes to construct the request body.
+This node sends an HTTP POST request to the `freeBusy` [Google Calendar API](https://developers.google.com/calendar/api/v3/reference/freebusy) to check when the specified calendars are busy within the defined time window. It uses the time window and calendar IDs obtained from previous nodes to construct the request body.
 
 #### Return free time slots
 
