@@ -46,6 +46,13 @@ Components of interest:
   
 <img alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/d19d0de1-c4ae-47a2-a869-99f0f4483e50">
 
+  or responsive tab that turn into a select component on mobile: https://www.hyperui.dev/components/application-ui/tabs#component-4
+
+  <img width="267" alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/c22c400d-3cef-4131-99b1-c64461e880ba">
+<img width="160" alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/3945561c-3148-40ac-924a-79ccc638646e">
+
+
+
   Alternatives using translation flag switcher: https://codepen.io/ScottWindon/pen/ExPqvyX?anon=true&view=pen 
   <img width="236" alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/cc2699fd-4b5b-4e25-8446-4bbeb4194b30">
 
@@ -59,6 +66,11 @@ Components of interest:
 
 * Responsive table: https://www.tailwindtoolbox.com/components/responsive-table
 
+* Filters https://www.hyperui.dev/components/application-ui/filters
+
+  <img width="210" alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/0515d689-0fa0-4536-b545-7c192bec9dfa">
+
+
 * Skeleton loading: https://codepen.io/muratbenli/pen/yLOYmgj
   
   <img width="406" alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/d1d0d9a0-4f6d-4b2d-bc2a-133983c20f10">
@@ -68,9 +80,9 @@ Circular avatar: https://codepen.io/oidre/full/ExPaaEJ
 
   <img alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/49067a84-761c-4efa-8f13-cf76b36c6dc4">
 
-* For availability status, using Badges: https://codepen.io/oidre/full/jOqNpKQ
+* For availability status, using HyperUI badge: https://www.hyperui.dev/components/application-ui/badges#component-4
 
-  <img alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/b1bb27d6-2aad-4c4a-aea1-09e44486cc05">
+  <img alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/7597964b-cf52-4fa1-906d-19ed63965126">
 
 * Notifications, using Tailwind alerts: https://codepen.io/oidre/full/vYGBaVZ
 
@@ -84,6 +96,11 @@ Circular avatar: https://codepen.io/oidre/full/ExPaaEJ
 *HyperUI Checkboxes grouped with highlight component: https://www.hyperui.dev/components/application-ui/checkboxes#component-6
 
   <img width="157" alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/961ab0e0-fa8b-4e10-8348-b9749e5195d1">
+
+### Login
+* Custom Google Login button using https://www.paulie.dev/posts/2023/11/a-set-of-sign-in-with-google-buttons-made-with-tailwind/#light-pill
+  
+  <img width="254" alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/161e28f4-c32e-46f5-85b8-fcf8dfcc8559">
 
 
 
