@@ -28,6 +28,27 @@ Images in Tailwind UI come almost exclusively from [Unsplash](https://unsplash.c
 
 ## Components
 
-Tailwind Components: This is a free and open-source collection of components built with Tailwind CSS. It provides a variety of components like buttons, cards, navigation bars, and more, which you can easily integrate into your projects.
+Tailwind Components: This is a free and open-source collection of components built with Tailwind CSS. It provides a variety of components like buttons, cards, navigation bars, and more, which you can easily integrate into your projects. https://tailwindcomponents.com/
 
-Website: [Tailwind Components](https://tailwindcomponents.com/)
+Tailwind Toolbox: Tailwind Toolbox offers free and premium Tailwind CSS templates and components. While they have some premium options, there are plenty of free templates and components available for use.
+https://www.tailwindtoolbox.com/
+
+Components of interest:
+
+* For the navbar: Nordic store minimal design starter template https://github.com/tailwindtoolbox/Nordic-Store
+
+  <img alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/cdc21ab0-368f-4955-b851-34b94f7ef53c">
+
+* For availability status: Badges: https://codepen.io/oidre/full/jOqNpKQ
+
+  <img alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/b1bb27d6-2aad-4c4a-aea1-09e44486cc05">
+
+* For notifications in Dashboard or Settings pages:
+Tailwind alerts: https://codepen.io/oidre/full/vYGBaVZ
+
+  <img alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/a4362918-0438-4196-9296-93781cea64e0">
+
+* To display user avatar in Settings and Dashboard pages
+Circular avatar: https://codepen.io/oidre/full/ExPaaEJ
+
+  <img alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/49067a84-761c-4efa-8f13-cf76b36c6dc4">
