@@ -3,12 +3,13 @@ I have integrated Airtable into our application to store and manage user data ef
 
 ### Frontend:
 - **Login Component:** 
-  - Upon successful login, fetches user data from Google and stores it in local storage.
+  - Upon successful login, fetches user data from Google.
   - Checks if the user exists in Airtable and creates a new user if not found.
+  - Updates user details and tokens in Airtable.
 
 - **Account Settings Component:**
   - Utilizes the CalendarSelector component to manage user's calendar selections.
-  - Saves selected calendars, Google tokens in Airtable.
+  - Saves selected calendars and Google tokens in Airtable.
   - Validates user existence before updating their information.
 
 ### Backend:
@@ -33,7 +34,6 @@ A simple structure was retained to store the data with appropriate [field types]
 * all 3 others `Long text`.
 
 <img alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/3fc40dd9-b868-45bb-89c9-30998d2282fb">
-
 
 ### Airtable environment
 
