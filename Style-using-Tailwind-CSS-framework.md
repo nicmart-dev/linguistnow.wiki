@@ -20,20 +20,15 @@ Documentation: Tailwind CSS has comprehensive and well-organized documentation. 
 
 ## Icons
 
-All of the icons we use in Tailwind UI come from [Heroicons](https://heroicons.com/), which is a free MIT-licensed icon set we designed and developed ourselves when we started working on Tailwind UI.
+All of the icons come from [Heroicons](https://heroicons.com/), which is a free MIT-licensed icon set we designed and developed ourselves when we started working on Tailwind UI.
 
 ## Images
 
-Images in Tailwind UI come almost exclusively from [Unsplash](https://unsplash.com/). It's a great resource if you need freely-usable photography for your projects.
+Images come almost exclusively from [Unsplash](https://unsplash.com/). It's a great resource if you need freely-usable photography for your projects.
 
 ## Components
 
-Tailwind Components: This is a free and open-source collection of components built with Tailwind CSS. It provides a variety of components like buttons, cards, navigation bars, and more, which you can easily integrate into your projects. https://tailwindcomponents.com/
-
-Tailwind Toolbox: Tailwind Toolbox offers free and premium Tailwind CSS templates and components. While they have some premium options, there are plenty of free templates and components available for use.
-https://www.tailwindtoolbox.com/
-
-Components of interest:
+I used or will be planning to use the below components to speed development process and get a polished look and feel.
 
 ### Navbar
 * Header, using Nordic store minimal design starter template https://github.com/tailwindtoolbox/Nordic-Store
@@ -41,25 +36,6 @@ Components of interest:
   <img alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/85e280a8-7136-4bfa-8748-5c3abf8f218c">
 
   <img alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/d854fd22-457a-4486-bf3c-bfd823bb7e78">
-
-* Language select using HyperUI base select component: https://www.hyperui.dev/components/application-ui/selects#component-1
-  
-<img alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/d19d0de1-c4ae-47a2-a869-99f0f4483e50">
-
-  or responsive tab that turn into a select component on mobile: https://www.hyperui.dev/components/application-ui/tabs#component-4
-
-  <img width="267" alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/c22c400d-3cef-4131-99b1-c64461e880ba">
-<img width="160" alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/3945561c-3148-40ac-924a-79ccc638646e">
-
-
-
-  Alternatives using translation flag switcher: https://codepen.io/ScottWindon/pen/ExPqvyX?anon=true&view=pen 
-  <img width="236" alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/cc2699fd-4b5b-4e25-8446-4bbeb4194b30">
-
-
-  or https://simplelocalize.io/blog/posts/create-language-selector-with-nextjs-and-tailwind/
- 
-  <img width="188" alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/15a37a4a-4401-459a-83a0-85d02893f456">
 
 
 ### Dashboard page
