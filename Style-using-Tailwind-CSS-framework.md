@@ -25,3 +25,9 @@ All of the icons we use in Tailwind UI come from [Heroicons](https://heroicons.c
 ## Images
 
 Images in Tailwind UI come almost exclusively from [Unsplash](https://unsplash.com/). It's a great resource if you need freely-usable photography for your projects.
+
+## Components
+
+Tailwind Components: This is a free and open-source collection of components built with Tailwind CSS. It provides a variety of components like buttons, cards, navigation bars, and more, which you can easily integrate into your projects.
+
+Website: [Tailwind Components](https://tailwindcomponents.com/)
