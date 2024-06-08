@@ -35,20 +35,67 @@ https://www.tailwindtoolbox.com/
 
 Components of interest:
 
-* For the navbar: Nordic store minimal design starter template https://github.com/tailwindtoolbox/Nordic-Store
+### Navbar
+* Header, using Nordic store minimal design starter template https://github.com/tailwindtoolbox/Nordic-Store
 
-  <img alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/cdc21ab0-368f-4955-b851-34b94f7ef53c">
+  <img alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/85e280a8-7136-4bfa-8748-5c3abf8f218c">
 
-* For availability status: Badges: https://codepen.io/oidre/full/jOqNpKQ
+  <img alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/d854fd22-457a-4486-bf3c-bfd823bb7e78">
 
-  <img alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/b1bb27d6-2aad-4c4a-aea1-09e44486cc05">
+* Language select using HyperUI base select component: https://www.hyperui.dev/components/application-ui/selects#component-1
+  
+<img alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/d19d0de1-c4ae-47a2-a869-99f0f4483e50">
 
-* For notifications in Dashboard or Settings pages:
-Tailwind alerts: https://codepen.io/oidre/full/vYGBaVZ
+  Alternatives using translation flag switcher: https://codepen.io/ScottWindon/pen/ExPqvyX?anon=true&view=pen 
+  <img width="236" alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/cc2699fd-4b5b-4e25-8446-4bbeb4194b30">
 
-  <img alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/a4362918-0438-4196-9296-93781cea64e0">
 
-* To display user avatar in Settings and Dashboard pages
+  or https://simplelocalize.io/blog/posts/create-language-selector-with-nextjs-and-tailwind/
+ 
+  <img width="188" alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/15a37a4a-4401-459a-83a0-85d02893f456">
+
+
+### Dashboard page
+
+* Responsive table: https://www.tailwindtoolbox.com/components/responsive-table
+
+* Skeleton loading: https://codepen.io/muratbenli/pen/yLOYmgj
+  
+  <img width="406" alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/d1d0d9a0-4f6d-4b2d-bc2a-133983c20f10">
+
+* To display user avatar
 Circular avatar: https://codepen.io/oidre/full/ExPaaEJ
 
   <img alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/49067a84-761c-4efa-8f13-cf76b36c6dc4">
+
+* For availability status, using Badges: https://codepen.io/oidre/full/jOqNpKQ
+
+  <img alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/b1bb27d6-2aad-4c4a-aea1-09e44486cc05">
+
+* Notifications, using Tailwind alerts: https://codepen.io/oidre/full/vYGBaVZ
+
+  <img alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/a4362918-0438-4196-9296-93781cea64e0">
+
+  or Hyper UI alert component: https://www.hyperui.dev/components/application-ui/alerts
+  <img width="154" alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/728b420c-33e4-4dd4-afaf-4054d819c67d">
+
+### Settings
+
+*HyperUI Checkboxes grouped with highlight component: https://www.hyperui.dev/components/application-ui/checkboxes#component-6
+
+  <img width="157" alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/961ab0e0-fa8b-4e10-8348-b9749e5195d1">
+
+
+
+### Footer
+
+* Hyper UI footer component: https://www.hyperui.dev/components/marketing/footers#component-3
+
+  <img width="303" alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/aac93d16-b256-4c37-8878-5fd0c1649b36">
+
+### Error page
+
+* Hyper UI 404 not found simple component: https://www.hyperui.dev/components/application-ui/error-pages#component-1
+
+  <img width="148" alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/36f1eafe-024f-4345-8c49-16c378f27606">
+
