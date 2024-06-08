@@ -1,3 +1,4 @@
+# Introduction
 <details>
   <summary>Why using Tailwind CSS?</summary>
 
@@ -14,3 +15,13 @@ Using Tailwind CSS for a web development capstone project can offer several adva
 Documentation: Tailwind CSS has comprehensive and well-organized documentation. This makes it easier to learn and implement, ensuring that you can effectively use its features in your project.
 
 </details>
+
+# Resources & assets
+
+## Icons
+
+All of the icons we use in Tailwind UI come from [Heroicons](https://heroicons.com/), which is a free MIT-licensed icon set we designed and developed ourselves when we started working on Tailwind UI.
+
+## Images
+
+Images in Tailwind UI come almost exclusively from [Unsplash](https://unsplash.com/). It's a great resource if you need freely-usable photography for your projects.
