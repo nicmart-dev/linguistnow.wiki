@@ -43,6 +43,12 @@ I am using the below components to speed development process and get a polished 
 
   <img width="465" alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/9c03a0b0-de07-4b7f-921f-c38cd28695c3">
 
+### Settings
+
+*  HyperUI Checkboxes grouped with highlight component: https://www.hyperui.dev/components/application-ui/checkboxes#component-6
+
+  <img width="157" alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/961ab0e0-fa8b-4e10-8348-b9749e5195d1">
+
 
 ### Dashboard page
 
@@ -51,12 +57,6 @@ I am using the below components to speed development process and get a polished 
 * Filters https://www.hyperui.dev/components/application-ui/filters
 
   <img alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/0515d689-0fa0-4536-b545-7c192bec9dfa">
-
-
-* Skeleton loading: https://flowbite.com/docs/components/skeleton/
-  
-  ![chrome-capture-2024-6-9](https://github.com/nicmart-dev/linguistnow/assets/10499747/04885b87-fc0d-401b-b8a5-0aeed3d67bb2)
-
 
 * To display user avatar
 Circular avatar: https://codepen.io/oidre/full/ExPaaEJ
@@ -67,24 +67,6 @@ Circular avatar: https://codepen.io/oidre/full/ExPaaEJ
 
   <img alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/7597964b-cf52-4fa1-906d-19ed63965126">
 
-* Notifications, using Tailwind alerts: https://codepen.io/oidre/full/vYGBaVZ
-
-  <img alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/a4362918-0438-4196-9296-93781cea64e0">
-
-  or Hyper UI alert component: https://www.hyperui.dev/components/application-ui/alerts
-  <img width="154" alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/728b420c-33e4-4dd4-afaf-4054d819c67d">
-
-### Settings
-
-*  HyperUI Checkboxes grouped with highlight component: https://www.hyperui.dev/components/application-ui/checkboxes#component-6
-
-  <img width="157" alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/961ab0e0-fa8b-4e10-8348-b9749e5195d1">
-
-### Login
-* Custom Google Login button using https://www.paulie.dev/posts/2023/11/a-set-of-sign-in-with-google-buttons-made-with-tailwind/#light-pill
-  
-  <img width="254" alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/161e28f4-c32e-46f5-85b8-fcf8dfcc8559">
-
 
 
 ### Footer
@@ -92,6 +74,20 @@ Circular avatar: https://codepen.io/oidre/full/ExPaaEJ
 * Hyper UI footer component: https://www.hyperui.dev/components/marketing/footers#component-3
 
   <img width="303" alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/aac93d16-b256-4c37-8878-5fd0c1649b36">
+
+### Global 
+
+* Skeleton loading: https://flowbite.com/docs/components/skeleton/
+  
+  ![chrome-capture-2024-6-9](https://github.com/nicmart-dev/linguistnow/assets/10499747/04885b87-fc0d-401b-b8a5-0aeed3d67bb2)
+
+
+* Notifications, using Tailwind alerts: https://codepen.io/oidre/full/vYGBaVZ
+
+  <img alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/a4362918-0438-4196-9296-93781cea64e0">
+
+  or Hyper UI alert component: https://www.hyperui.dev/components/application-ui/alerts
+  <img width="154" alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/728b420c-33e4-4dd4-afaf-4054d819c67d">
 
 ### Error page
 
