@@ -37,6 +37,12 @@ I used or will be planning to use the below components to speed development proc
 
   <img alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/d854fd22-457a-4486-bf3c-bfd823bb7e78">
 
+### Hero component
+
+* Hero with Background Image - Tailwind Component: https://kopi.dev/tailwind/hero-with-background-image/
+
+  <img width="465" alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/9c03a0b0-de07-4b7f-921f-c38cd28695c3">
+
 
 ### Dashboard page
 
@@ -69,7 +75,7 @@ Circular avatar: https://codepen.io/oidre/full/ExPaaEJ
 
 ### Settings
 
-*HyperUI Checkboxes grouped with highlight component: https://www.hyperui.dev/components/application-ui/checkboxes#component-6
+*  HyperUI Checkboxes grouped with highlight component: https://www.hyperui.dev/components/application-ui/checkboxes#component-6
 
   <img width="157" alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/961ab0e0-fa8b-4e10-8348-b9749e5195d1">
 
