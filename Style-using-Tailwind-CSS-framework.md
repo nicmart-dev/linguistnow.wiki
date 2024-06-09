@@ -28,7 +28,7 @@ Images come almost exclusively from [Unsplash](https://unsplash.com/). It's a gr
 
 ## Components
 
-I used or will be planning to use the below components to speed development process and get a polished look and feel.
+I am using the below components to speed development process and get a polished look and feel.
 
 ### Navbar
 * Header, using Nordic store minimal design starter template https://github.com/tailwindtoolbox/Nordic-Store
@@ -50,12 +50,13 @@ I used or will be planning to use the below components to speed development proc
 
 * Filters https://www.hyperui.dev/components/application-ui/filters
 
-  <img width="210" alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/0515d689-0fa0-4536-b545-7c192bec9dfa">
+  <img alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/0515d689-0fa0-4536-b545-7c192bec9dfa">
 
 
-* Skeleton loading: https://codepen.io/muratbenli/pen/yLOYmgj
+* Skeleton loading: https://flowbite.com/docs/components/skeleton/
   
-  <img width="406" alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/d1d0d9a0-4f6d-4b2d-bc2a-133983c20f10">
+  ![chrome-capture-2024-6-9](https://github.com/nicmart-dev/linguistnow/assets/10499747/04885b87-fc0d-401b-b8a5-0aeed3d67bb2)
+
 
 * To display user avatar
 Circular avatar: https://codepen.io/oidre/full/ExPaaEJ
