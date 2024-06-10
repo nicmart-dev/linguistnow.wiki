@@ -52,7 +52,13 @@ I am using the below components to speed development process and get a polished 
 
 ### Dashboard page
 
-* Responsive table: https://www.tailwindtoolbox.com/components/responsive-table
+
+At first used 
+* Responsive table: implemented https://ui.shadcn.com/docs/components/data-table with https://ui.shadcn.com/docs/components/button and https://ui.shadcn.com/docs/components/input
+  Note: At first used https://datatables.net/ but not compatible with React.
+
+<img width="401" alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/19a798eb-98d1-4c1b-a8b3-b4f3c4c838fe">
+
 
 * Filters https://www.hyperui.dev/components/application-ui/filters
 
@@ -71,9 +77,10 @@ Circular avatar: https://codepen.io/oidre/full/ExPaaEJ
 
 ### Footer
 
-* Hyper UI footer component: https://www.hyperui.dev/components/marketing/footers#component-3
+* Footer from Nordic store minimal design starter template https://github.com/tailwindtoolbox/Nordic-Store
 
-  <img width="303" alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/aac93d16-b256-4c37-8878-5fd0c1649b36">
+  <img width="508" alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/7c6aedd9-7ffb-42d7-a2cd-2f81c897b585">
+
 
 ### Global 
 
