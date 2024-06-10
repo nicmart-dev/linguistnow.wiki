@@ -1,3 +1,12 @@
+# User journey
+
+1. Linguist signs in with Google account.
+2. Linguist selects one or more calendars.
+3. Project Manager signs in with Google account.
+4. Application checks live for available time slots on selected calendars.
+5. Application filters users based on availability and returns the list of available users for the project.
+
+# Site map with screenshots
 - Login
   <details>
   <summary>Click to show screenshot</summary>
