@@ -60,15 +60,6 @@ At first used
 <img width="401" alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/19a798eb-98d1-4c1b-a8b3-b4f3c4c838fe">
 
 
-* Filters https://www.hyperui.dev/components/application-ui/filters
-
-  <img alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/0515d689-0fa0-4536-b545-7c192bec9dfa">
-
-* To display user avatar
-Circular avatar: https://codepen.io/oidre/full/ExPaaEJ
-
-  <img alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/49067a84-761c-4efa-8f13-cf76b36c6dc4">
-
 * For availability status, using HyperUI badge: https://www.hyperui.dev/components/application-ui/badges#component-4
 
   <img alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/7597964b-cf52-4fa1-906d-19ed63965126">
