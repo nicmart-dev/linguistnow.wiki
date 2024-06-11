@@ -33,8 +33,6 @@ I am using the below components to speed development process and get a polished 
 ### Navbar
 * Header, using Nordic store minimal design starter template https://github.com/tailwindtoolbox/Nordic-Store
 
-  <img alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/85e280a8-7136-4bfa-8748-5c3abf8f218c">
-
   <img alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/d854fd22-457a-4486-bf3c-bfd823bb7e78">
 
 ### Hero component
@@ -52,18 +50,11 @@ I am using the below components to speed development process and get a polished 
 
 ### Dashboard page
 
-
-At first used 
 * Responsive table: implemented https://ui.shadcn.com/docs/components/data-table with https://ui.shadcn.com/docs/components/button and https://ui.shadcn.com/docs/components/input
-  Note: At first used https://datatables.net/ but not compatible with React.
 
-<img width="401" alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/19a798eb-98d1-4c1b-a8b3-b4f3c4c838fe">
+  <img width="494" alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/1586572f-545a-4b22-8a9a-7fb7f1b0a286">
 
-
-* For availability status, using HyperUI badge: https://www.hyperui.dev/components/application-ui/badges#component-4
-
-  <img alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/7597964b-cf52-4fa1-906d-19ed63965126">
-
+  Note: At first used https://datatables.net/ but decided against it as not compatible with React.
 
 
 ### Footer
@@ -79,17 +70,4 @@ At first used
   
   ![chrome-capture-2024-6-9](https://github.com/nicmart-dev/linguistnow/assets/10499747/04885b87-fc0d-401b-b8a5-0aeed3d67bb2)
 
-
-* Notifications, using Tailwind alerts: https://codepen.io/oidre/full/vYGBaVZ
-
-  <img alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/a4362918-0438-4196-9296-93781cea64e0">
-
-  or Hyper UI alert component: https://www.hyperui.dev/components/application-ui/alerts
-  <img width="154" alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/728b420c-33e4-4dd4-afaf-4054d819c67d">
-
-### Error page
-
-* Hyper UI 404 not found simple component: https://www.hyperui.dev/components/application-ui/error-pages#component-1
-
-  <img width="148" alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/36f1eafe-024f-4345-8c49-16c378f27606">
 
