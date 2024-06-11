@@ -1,10 +1,12 @@
-## Install
+# Install
 
 To install and run the LinguistNow application, follow these steps:
 
-### Google OAuth setup
+## Google OAuth setup
 
 Follow steps in https://github.com/nicmart-dev/linguistnow/wiki/Set-up-OAuth-in-Google-Cloud
+
+## Install front-end and backend
 
 ### Airtable Database
 
@@ -52,3 +54,10 @@ Follow steps in https://github.com/nicmart-dev/linguistnow/wiki/Set-up-OAuth-in-
 4. Import n8n workflow configuration in `n8n\Determine_Google_Calendar_availability.json` per https://docs.n8n.io/courses/level-one/chapter-6 (ie. Open a new workflow in your n8n instance, copy in the JSON, or select Workflow menu icon `> Import from file`)
 
 After following these steps, you should have the LinguistNow application up and running, along with the n8n workflow automation tool.
+
+## Set up new users
+
+By default when you run the app `http://localhost:3000/` and first sign in with Google, you'll be logged in as a linguist.
+We recommend you have two Google accounts so the other can be used to sign in as a Project Manager too and you can then follow the [user journey](https://github.com/nicmart-dev/linguistnow/wiki/Sitemap-and-user-journey).
+
+To change one of the accounts to have Project Manager role, log in to [Airtable](https://github.com/nicmart-dev/linguistnow/wiki/Store-user-data-in-Airtable) and change role for corresponding user from `Linguist` to `Project Manager`.
