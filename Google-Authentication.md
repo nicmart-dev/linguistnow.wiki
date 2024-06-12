@@ -1,7 +1,7 @@
 ### Overview
 This design outlines how Google Authentication is integrated into the React application using the `@react-oauth/google` package, [configured](https://github.com/nicmart-dev/linguistnow/wiki/Set-up-OAuth-in-Google-Cloud) against Google OAuth2 authorization flow with both access and refresh tokens.
 
-Considering the limited time, to minimize risk, `@react-oauth/google` was implemented, preferring a simpler, more streamlined approach to OAuth integration which suits React application.
+Considering the limited time, that package was implemented, preferring a simpler, more streamlined approach to OAuth integration which suits React application.
 
 <details>
   <summary>Show Pros/Cons</summary>
