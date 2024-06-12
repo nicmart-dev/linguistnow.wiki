@@ -40,6 +40,8 @@ Ultimately, the best choice depends on your project's specific needs, your team'
 
 </details>
 
+Note: n8n Google Authentication is covered by [n8n workflow page](https://github.com/nicmart-dev/linguistnow/wiki/n8n-workflow-integration#check-when-busy). 
+
 ### Components
 
 1. **App Component**
