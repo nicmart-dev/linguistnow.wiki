@@ -1,6 +1,6 @@
 # Overview
 
-The app was styled using Tailwind CSS, a very popular utility-first framework with a comprehensive [documentation](https://tailwindcss.com/docs/installation)that reduce time to create CSS
+The app was styled using Tailwind CSS, a very popular utility-first framework with a comprehensive [documentation](https://tailwindcss.com/docs/installation) that reduce time to create CSS
 
 
 <details>
