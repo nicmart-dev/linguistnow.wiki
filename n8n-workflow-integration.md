@@ -39,9 +39,10 @@ Nodes are executed in order stated below for separation of concerns.
 #### Stringify calendar list
 
 This node takes the input items and adds a new field called 'parsedCalendarIds' to the JSON of each one. It parses the list of calendar IDs received from the previous node and converts them into an array of objects with an 'id' property. The resulting array is then stringified and added to the 'parsedCalendarIds' property of the input JSON.
+
 #### Check when busy
 
-This node sends an HTTP POST request to the `freeBusy` [Google Calendar API](https://developers.google.com/calendar/api/v3/reference/freebusy) to check when the specified calendars are busy within the defined time window. It uses the time window and calendar IDs obtained from previous nodes to construct the request body.
+This node sends an HTTP POST request to the `freeBusy` [Google Calendar API](https://developers.google.com/calendar/api/v3/reference/freebusy), using [credentials set up](https://github.com/nicmart-dev/linguistnow/wiki/Set-up-OAuth-in-Google-Cloud#in-n8n-workflow), to check when the specified calendars are busy within the defined time window. It uses the time window and calendar IDs obtained from previous nodes to construct the request body.
 
 #### Return free time slots
 
