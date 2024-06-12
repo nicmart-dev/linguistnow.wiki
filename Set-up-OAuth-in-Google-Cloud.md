@@ -6,18 +6,22 @@ OAuth 2.0 Client ID and secret created for `google-auth-library` used in React a
 
 # Google API client ID setup instructions
 
-## Create project and configure consent
+## Create project
 1. Go to https://console.cloud.google.com/apis/dashboard
 
 2. Click `CREATE PROJECT` button, choose any name
 
-3. Click `CONFIGURE CONSENT SCREEN` button or go to your OAuth Consent Screen https://console.cloud.google.com/apis/credentials/consent
+## Configure consent screen
 
-4. Select `External` and click `CREATE` button
+1. Click `CONFIGURE CONSENT SCREEN` button or go to your OAuth Consent Screen https://console.cloud.google.com/apis/credentials/consent
 
-5. Fill in mandatory fields and click `SAVE AND CONTINUE` button, and click that button again in the `Scopes` screen
+2. Select `External` and click `CREATE` button
 
-6. Add your account email as test user with `ADD USERS` button, click `SAVE AND CONTINUE` button
+3. Fill in mandatory fields and click `SAVE AND CONTINUE` button, and click that button again in the `Scopes` screen
+
+4. Add your account email as test user with `ADD USERS` button, click `SAVE AND CONTINUE` button
+
+Note: please set up at least 2 Google accounts to use as test users, one of which we will later [set up in Airtable](https://github.com/nicmart-dev/linguistnow/wiki/Install-instructions#set-up-new-users) with  `Project Manager` role (the other being created automatically upon first login in the app with `Linguist` role. 
 
 ## Create credentials
 
