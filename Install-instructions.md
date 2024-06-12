@@ -68,7 +68,7 @@ Follow steps in https://github.com/nicmart-dev/linguistnow/wiki/Set-up-OAuth-in-
    npm start
    ```
 
-After following these steps, you should have the LinguistNow application up and running, along with the n8n workflow automation tool.
+After following these steps, you should have the LinguistNow application up and running, along with the n8n workflow automation tool. You can also run it all by navigating back to the root and chain starting express server, n8n, and react app, with a single `npm start`
 
 ## Set up new users
 
