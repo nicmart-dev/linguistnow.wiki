@@ -64,5 +64,6 @@ Ultimately, the best choice depends on your project's specific needs, your team'
 ### Dashboard page
 
 - Get list of linguists at page load from Airtable
+- Check validity of access token for each user against Google API and use refresh token to get new one if needed
 - For each linguist, check their availability using n8n workflow, sending `Calendar IDs` and `access token` stored in Airtable
 - n8n workflow runs once for each linguist and uses access token given in [Check when busy](https://github.com/nicmart-dev/linguistnow/wiki/n8n-workflow-integration#check-when-busy) action node
