@@ -49,14 +49,14 @@ Ultimately, the best choice depends on your project's specific needs, your team'
 
 - Manages authentication state and route redirection.
 - Uses `GoogleOAuthProvider` to wrap the app.
-- Checks for existing token in `localStorage` for initial authentication.
+- Checks for existing access token in state for initial authentication.
 - Implements `PrivateRoute` for protecting sensitive routes.
 
 ### Login Component
 
 - Renders Google sign-in button.
 - Handles successful and failed sign-in attempts.
-- Stores authentication tokens securely.
+- Stores authentication tokens.
 - Updates global authentication state.
 
 
