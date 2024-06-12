@@ -35,10 +35,8 @@ Note: In the future, several or all of them could be removed and instead passed 
 ### Action nodes:
 
 Nodes are executed in order stated below for separation of concerns.
-<details>
-  <summary>Click to show them</summary>
   
-  #### Stringify calendar list
+#### Stringify calendar list
 
 This node takes the input items and adds a new field called 'parsedCalendarIds' to the JSON of each one. It parses the list of calendar IDs received from the previous node and converts them into an array of objects with an 'id' property. The resulting array is then stringified and added to the 'parsedCalendarIds' property of the input JSON.
 #### Check when busy
@@ -64,14 +62,11 @@ This node removes non-working hours from the free slots received from the previo
 #### Ensure at least 8h free each day
 
 This node checks if each day has at least 8 hours of free time.
-</details>
 
 
 ### Variables defined and used by the above nodes.
 Those variables are used by the action nodes previously defined. 
 
-<details>
-  <summary>Click to show the variables defined</summary>
 
 #### Set Time Window
 
@@ -88,5 +83,3 @@ This node sets the local timezone for date/time conversions. It ensures that dat
 #### Set Working Hours
 
 This node sets the working hours start and end times. It defines the start and end times of the working hours to be considered for scheduling.
-  
-</details>
