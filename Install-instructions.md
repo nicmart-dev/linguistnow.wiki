@@ -87,4 +87,7 @@ Note: After following these steps, you should have the LinguistNow application u
 By default when you run the app `http://localhost:3000/` and first sign in with Google, you'll be logged in as a linguist.
 We recommend you have two Google accounts so the other can be used to sign in as a Project Manager too and you can then follow the [user journey](https://github.com/nicmart-dev/linguistnow/wiki/Sitemap-and-user-journey).
 
-To change one of the accounts to have Project Manager role, log in to [Airtable](https://github.com/nicmart-dev/linguistnow/wiki/Store-user-data-in-Airtable) and change role for corresponding user from `Linguist` to `Project Manager`.
+To do this:
+1. Log in to the app with each Google, account, so the corresponding user row is created in Airtable. 
+
+2. Change one of the accounts to have Project Manager role, by logging in to [Airtable](https://github.com/nicmart-dev/linguistnow/wiki/Store-user-data-in-Airtable) and then changing role for corresponding user from `Linguist` to `Project Manager`.
