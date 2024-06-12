@@ -1,24 +1,9 @@
 # Install
 
-To install and run the LinguistNow application, follow these steps:
+To install and run the LinguistNow application, follow these steps in order listed below:
 
-## Google OAuth setup
-
-Follow steps in https://github.com/nicmart-dev/linguistnow/wiki/Set-up-OAuth-in-Google-Cloud
 
 ## Install front-end and backend
-
-### Airtable Database
-
-1. Click on Airtable share link https://airtable.com/apps6wMV6ppYNZO2L/shriM67YiDaTMkebK
-
-2. CLick "Use this data"
-
-3. In `.env` variable `AIRTABLE_BASE_ID` with the url part that starts with "app"
-
-4. Create a personal access token https://airtable.com/create/tokens
-
-5. Update your `.env` variable `AIRTABLE_PERSONAL_ACCESS_TOKEN` with your token id (starts with "pat")
 
 ### Server
 
@@ -30,10 +15,39 @@ Follow steps in https://github.com/nicmart-dev/linguistnow/wiki/Set-up-OAuth-in-
    npm install
    ```
 
-3. Start the Express server.
+3. Copy file `example.env` naming it `.env`
+
+
+Note: We will start our Express server after setting up Google credentials below. 
+
+
+### React app
+
+1. Navigate to the `client` directory.
+
+2. Install dependencies using npm.
+
    ```
-   npm start
+   npm install
    ```
+
+3. Copy file `example.env` naming it `.env`
+
+Note: We will start our app after setting up Google credentials below. 
+
+
+### Airtable Database
+
+1. Click on Airtable share link https://airtable.com/apps6wMV6ppYNZO2L/shriM67YiDaTMkebK
+
+2. CLick "Use this data". This should create your own empty database with the same schema. 
+
+3. Navigate back to `server` and in the `.env` variable `AIRTABLE_BASE_ID` with the url part that starts with "app"
+
+4. Create a personal access token https://airtable.com/create/tokens
+
+5. In that same `.env` variable, update `AIRTABLE_PERSONAL_ACCESS_TOKEN` with your token id (begins with `pat`)
+
 
 ### n8n
 
@@ -51,24 +65,20 @@ Follow steps in https://github.com/nicmart-dev/linguistnow/wiki/Set-up-OAuth-in-
    n8n start
    ```
 
-4. Import n8n workflow configuration in `n8n\Determine_Google_Calendar_availability.json` per https://docs.n8n.io/courses/level-one/chapter-6 (ie. Open a new workflow in your n8n instance, copy in the JSON, or select Workflow menu icon `> Import from file`)
+4. In the app that opened in your browser, import n8n workflow configuration in `n8n\Determine_Google_Calendar_availability.json` per https://docs.n8n.io/courses/level-one/chapter-6 (ie. Open a new workflow in your n8n instance, copy in the JSON, or select Workflow menu icon `> Import from file`)
 
-### React app
+Note: we will set the Google credentials to use for node `Check if busy` in the next step below. 
 
-1. Navigate to the `client` directory.
+## Google OAuth setup
 
-2. Install dependencies using npm.
+Follow steps in https://github.com/nicmart-dev/linguistnow/wiki/Set-up-OAuth-in-Google-Cloud
 
-   ```
-   npm install
-   ```
 
-3. Start the app.
-   ```
-   npm start
-   ```
+## Start our app
 
-After following these steps, you should have the LinguistNow application up and running, along with the n8n workflow automation tool. You can also run it all by navigating back to the root and chain starting express server, n8n, and react app, with a single `npm start`
+Navigate back to the root run `npm start` which will start both React app client and Express server using the `npm-run-all` library. 
+
+Note: After following these steps, you should have the LinguistNow application up and running, along with the n8n workflow automation tool. 
 
 ## Set up new users
 
