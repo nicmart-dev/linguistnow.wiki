@@ -27,7 +27,7 @@ OAuth 2.0 Client ID and secret created for `google-auth-library` used in React a
 
 3. Now we will create two sets, one to be used by the Google Auth library in our app, and another by the [n8n](https://github.com/nicmart-dev/linguistnow/wiki/n8n-workflow-integration#action-nodes) workflow `Check when busy` action node
 
-# Google Auth library
+### Google Auth library
 
 3. In the Application type dropdown, select `Web application` and give it a recognizable name like `google-auth-library`
 
