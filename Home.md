@@ -5,7 +5,7 @@ You will find several pages providing software design documents as well as [inst
 # Software design documents
 
 ## Authentication and Google APIs
-[Google Authentication in React app](https://github.com/nicmart-dev/linguistnow/wiki/Google-Authentication-in-React-app)
+[Google Authentication](https://github.com/nicmart-dev/linguistnow/wiki/Google-Authentication)
 
 [Integration of Google Calendar API](https://github.com/nicmart-dev/linguistnow/wiki/Integration-of-Google-Calendar-API)
 
