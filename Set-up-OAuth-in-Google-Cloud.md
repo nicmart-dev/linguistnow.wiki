@@ -29,33 +29,52 @@ OAuth 2.0 Client ID and secret created for `google-auth-library` used in React a
 
 ### Google Auth library
 
-3. In the Application type dropdown, select `Web application` and give it a recognizable name like `google-auth-library`
+1. In the Application type dropdown, select `Web application` and give it a recognizable name like `google-auth-library`
 
-4. Under `Authorized redirect URIs`, select + ADD URI. Paste in `http://localhost:3000`.
+2. Under `Authorized redirect URIs`, select + ADD URI. Paste in `http://localhost:3000`.
 You may also want to set `http://localhost:3000` `http://localhost:8080` `http://localhost` in `Authorized JavaScript origins` field too.
 
-5. Select `CREATE` button and in the OAuth client created modal that appears, click `DOWNLOAD JSON`
+3. Select `CREATE` button
+
+4. In the OAuth client created modal that appears, click `DOWNLOAD JSON`
 
 ### n8n
 
-Follow the same steps above but
-1. name the credential `n8n`
-2. Under `Authorized JavaScript origins` enter `http://localhost:5678`
-3. Under `Authorized redirect URIs
-`, enter `http://localhost:5678/rest/oauth2-credential/callback`
+1. In the Application type dropdown, select `Web application` and name it `n8n`
+
+2. Under `Authorized redirect URIs`, select + ADD URI. Paste in `http://localhost:5678/rest/oauth2-credential/callback`.
+3. Set `http://localhost:5678` in `Authorized JavaScript origins` field too.
+
+4. Select `CREATE` button
 
 
 Note: here is an article for reference for more details using n8n as reference application https://console.cloud.google.com/apis/credentials 
 
-## Configure the app to use the client id and secret
+## Configure to use the client id and secret
 
-1. Store JSON from previous step (or download from https://console.cloud.google.com/apis/credentials) in `server\config\oauth2.keys.json`
+### in our app
+
+Prerequisite: complete [install](https://github.com/nicmart-dev/linguistnow/wiki/Install-instructions#install-front-end-and-backend) of React app and server. 
+
+1. Download JSON from `google-auth-library` credential (which you downloaded from an earlier step, or from https://console.cloud.google.com/apis/credentials) to `server\config\oauth2.keys.json`
 
 2. Navigate to `server` and `client` directories, and copy `example.env` as `.env` file in each case
 
 3. Extract from `oauth2.keys.json` `REACT_APP_GOOGLE_CLIENT_ID` and `REACT_APP_GOOGLE_CLIENT_SECRET` and save it to `client\.env`
 
+### in n8n workflow
 
+Prerequisite: complete [install and import](https://github.com/nicmart-dev/linguistnow/wiki/Install-instructions#n8n) of n8n configuration. 
+
+1. Open action node `Check when busy`
+
+2. Enter your new Client ID and Client Secret from Google Cloud Console in the credentials modal.
+
+3. Select Sign in with Google to complete your Google authentication.
+
+4. Save your new credentials. 
+
+Note: here is an article for reference for more details about this node https://docs.n8n.io/integrations/builtin/credentials/google/oauth-generic/
 
 
 
