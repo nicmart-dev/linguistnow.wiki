@@ -1,5 +1,5 @@
 ### Overview
-This document outlines the implementation of internationalization (i18n) using the `react-intl` library in a React application. String translations are externalized to a `strings.json` file.
+This document outlines the implementation of internationalization (i18n) using the [react-intl](https://www.npmjs.com/package/react-intl) library in a React application. String translations are externalized to a `strings.json` file.
 
 ### Components Involved
 
