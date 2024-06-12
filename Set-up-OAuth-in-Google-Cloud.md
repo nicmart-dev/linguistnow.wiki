@@ -20,16 +20,30 @@ OAuth 2.0 Client ID and secret created for `google-auth-library` used in React a
 6. Add your account email as test user with `ADD USERS` button, click `SAVE AND CONTINUE` button
 
 ## Create credentials
+
 1. Go to Credentials page https://console.cloud.google.com/apis/credentials 
 
 2. Click `Create credentials` button and select `OAuth client ID`
 
-3. In the Application type dropdown, select `Web application`. Google automatically generates a name.
+3. Now we will create two sets, one to be used by the Google Auth library in our app, and another by the [n8n](https://github.com/nicmart-dev/linguistnow/wiki/n8n-workflow-integration#action-nodes) workflow `Check when busy` action node
+
+# Google Auth library
+
+3. In the Application type dropdown, select `Web application` and give it a recognizable name like `google-auth-library`
 
 4. Under `Authorized redirect URIs`, select + ADD URI. Paste in `http://localhost:3000`.
 You may also want to set `http://localhost:3000` `http://localhost:8080` `http://localhost` in `Authorized JavaScript origins` field too.
 
 5. Select `CREATE` button and in the OAuth client created modal that appears, click `DOWNLOAD JSON`
+
+# n8n
+
+Follow the same steps above but
+1. name the credential `n8n`
+2. Under `Authorized JavaScript origins` enter `http://localhost:5678`
+3. Under `Authorized redirect URIs
+`, enter `http://localhost:5678/rest/oauth2-credential/callback`
+
 
 Note: here is an article for reference for more details using n8n as reference application https://console.cloud.google.com/apis/credentials 
 
