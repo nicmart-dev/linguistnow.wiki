@@ -1,5 +1,9 @@
-# 1. Introduction
-The purpose of this document is to outline the integration of n8n, an open-source workflow automation tool, into the LinguistNow application.
+# 1. Overview
+The app is using n8n, an open-source workflow automation tool, to determine linguist availability against Google Calendar API. 
+It is using [n8n npm](https://www.npmjs.com/package/n8n) library. 
+
+After [install](https://github.com/nicmart-dev/linguistnow/wiki/Install-instructions#n8n), workflow can be managed through UI at http://localhost:5678 per [env](https://github.com/nicmart-dev/linguistnow/blob/9c05725fe67713061450e9e88849b0f4a76b0889/server/example.env#L9) variable.
+
 
 ## Why n8n?
 Even though the current implementation relies on making HTTP request and running JS code, which could be managed in Node.js Express server, I want to show it is possible to easily extend this to many other services (eg. using their existing template to [suggest meeting slot using AI](https://n8n.io/workflows/1953-suggest-meeting-slots-using-ai/), or many building blocks to connect to one of the 500+ apps and services they support) following a more no-code approach.
