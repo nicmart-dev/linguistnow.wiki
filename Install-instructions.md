@@ -53,6 +53,21 @@ Follow steps in https://github.com/nicmart-dev/linguistnow/wiki/Set-up-OAuth-in-
 
 4. Import n8n workflow configuration in `n8n\Determine_Google_Calendar_availability.json` per https://docs.n8n.io/courses/level-one/chapter-6 (ie. Open a new workflow in your n8n instance, copy in the JSON, or select Workflow menu icon `> Import from file`)
 
+### React app
+
+1. Navigate to the `client` directory.
+
+2. Install dependencies using npm.
+
+   ```
+   npm install
+   ```
+
+3. Start the app.
+   ```
+   npm start
+   ```
+
 After following these steps, you should have the LinguistNow application up and running, along with the n8n workflow automation tool.
 
 ## Set up new users
