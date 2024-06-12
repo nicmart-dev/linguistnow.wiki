@@ -36,7 +36,7 @@ You may also want to set `http://localhost:3000` `http://localhost:8080` `http:/
 
 5. Select `CREATE` button and in the OAuth client created modal that appears, click `DOWNLOAD JSON`
 
-# n8n
+### n8n
 
 Follow the same steps above but
 1. name the credential `n8n`
