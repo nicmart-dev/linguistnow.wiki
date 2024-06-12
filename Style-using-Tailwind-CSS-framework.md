@@ -1,4 +1,8 @@
-# Introduction
+# Overview
+
+The app was styled using Tailwind CSS, a very popular utility-first framework with a comprehensive [documentation](https://tailwindcss.com/docs/installation)that reduce time to create CSS
+
+
 <details>
   <summary>Why using Tailwind CSS?</summary>
 
@@ -28,7 +32,7 @@ Images come almost exclusively from [Unsplash](https://unsplash.com/). It's a gr
 
 ## Components
 
-I am using the below components to speed development process and get a polished look and feel.
+The app is using the below components, to speed development process and get a polished look and feel.
 
 ### Navbar
 * Header, using Nordic store minimal design starter template https://github.com/tailwindtoolbox/Nordic-Store
@@ -50,7 +54,7 @@ I am using the below components to speed development process and get a polished 
 
 ### Dashboard page
 
-* Responsive table: implemented https://ui.shadcn.com/docs/components/data-table with https://ui.shadcn.com/docs/components/button and https://ui.shadcn.com/docs/components/input
+* Responsive table: implemented https://ui.shadcn.com/docs/components/data-table with [button](https://ui.shadcn.com/docs/components/button) and [input](https://ui.shadcn.com/docs/components/input).
 
   <img width="494" alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/1586572f-545a-4b22-8a9a-7fb7f1b0a286">
 
