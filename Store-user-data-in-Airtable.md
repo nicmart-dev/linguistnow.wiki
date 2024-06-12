@@ -1,5 +1,9 @@
 ## Overview:
-I have integrated Airtable into our application to store and manage user data efficiently. Below are the key steps and components involved in this implementation:
+Airtable is used is the app to store and manage user data efficiently and effortlessly. 
+
+Access the base at https://airtable.com/ after [creating it](https://github.com/nicmart-dev/linguistnow/wiki/Install-instructions#airtable-database). 
+
+Below are the key steps and components involved in this implementation:
 
 ### Frontend:
 - **Login Component:** 
