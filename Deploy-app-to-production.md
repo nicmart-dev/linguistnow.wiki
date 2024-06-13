@@ -18,7 +18,7 @@ const oAuth2Client = new OAuth2Client(
     keys.web.redirect_uris[0]
 );
 ```
-If using Render as hosting provider, an alternative solution is to store `oauth2.keys.json` as a [secret file](https://docs.render.com/configure-environment-variables#secret-files.), but need to find out how to access it so it works both locally and when deployed on hosting provider.
+If using Render as hosting provider, an alternative solution is to store `oauth2.keys.json` as a [secret file](https://docs.render.com/configure-environment-variables#secret-files.), and [configure the code](https://chatgpt.com/share/57a5e6e4-bc5c-4ee8-a356-495085c84095) to access it so it works both locally and when deployed.
 
 ## Optional: If server and client on same host provider
 Prerequisite: move Express server from `server` folder to the root of the repository.
