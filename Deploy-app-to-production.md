@@ -3,6 +3,8 @@ We will be deploying both client and server together, with the Express server at
 # Prepare app for deployment
 The below was extracted from [these instructions](https://medium.com/geekculture/build-and-deploy-a-web-application-with-react-and-node-js-express-bce2c3cfec32#:~:text=npm%20run%20dev-,Deployment,-Before%20deploying%20the).
 
+Prerequisite: move Express server from `server` folder to the root of the repository.
+
 1. Update `Package.json` at the root
 ```js 
 "scripts": {
