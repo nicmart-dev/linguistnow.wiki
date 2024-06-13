@@ -4,7 +4,7 @@ We will be deploying both client and server together, with the Express server at
 The below was extracted from [these instructions](https://medium.com/geekculture/build-and-deploy-a-web-application-with-react-and-node-js-express-bce2c3cfec32#:~:text=npm%20run%20dev-,Deployment,-Before%20deploying%20the).
 
 ##  Loading credentials from environment variables
-In `server` folder, move `oauth2.keys.json` to `.env` per https://cloud.google.com/nodejs/docs/reference/google-auth-library/latest#loading-credentials-from-environment-variables, or just [externalize](https://chatgpt.com/share/57a5e6e4-bc5c-4ee8-a356-495085c84095) 3 variables from authController.js
+In `server` folder, move `oauth2.keys.json` to `.env` per https://cloud.google.com/nodejs/docs/reference/google-auth-library/latest#loading-credentials-from-environment-variables, or just [externalize](https://chatgpt.com/share/57a5e6e4-bc5c-4ee8-a356-495085c84095) 3 variables from `authController.js`
 
 ```js 
 // Download your OAuth2 configuration from Google Developers Console
@@ -18,7 +18,7 @@ const oAuth2Client = new OAuth2Client(
     keys.web.redirect_uris[0]
 );
 ```
-
+If using Render as hosting provider, an alternative solution is to store `oauth2.keys.json` as a [secret file](https://docs.render.com/configure-environment-variables#secret-files.), but need to find out how to access it so it works both locally and when deployed on hosting provider.
 
 ## Optional: If server and client on same host provider
 Prerequisite: move Express server from `server` folder to the root of the repository.
