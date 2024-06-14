@@ -1,4 +1,4 @@
-The Node Express `server` folder has been deployed to Render. The React app will be deployed to Netlify.
+The Node Express `server` folder has been deployed to Render on https://linguistnow.onrender.com/. The React app will be deployed to Netlify.
 
 # Prepare app for deployment
 
