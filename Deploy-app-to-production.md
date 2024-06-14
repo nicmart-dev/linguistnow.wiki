@@ -96,10 +96,28 @@ Prerequisite: follow n8n steps to [configure your workflow](https://github.com/n
 
 3. Don't forget to click _Save Changes_ button
 
+# Deploy React app on Netlify
 
+1. Choose to create new repo https://app.netlify.com/start/repos and select _GitHub_
 
+2. Select your repo
 
+3. Click [Build Settings](https://docs.netlify.com/configure-builds/overview/#basic-build-settings)
 
+4. Set Base directory field to `client`
 
+5. Change the "Build command" to `CI=false npm run build` (to ignore any warnings in the code)
 
+6. Set _Publish directory_ field to `client/build`
+
+7. Click _Add environment variables_ button
+
+8. Create 4 keys below:
+  * Create key `REACT_APP_BASE_URL` and copy value from the `example.env` in the  repo `client` folder
+
+  * Create keys `REACT_APP_GOOGLE_CLIENT_ID` and `REACT_APP_GOOGLE_CLIENT_SECRET` with values from the [Google OAuth2 credentials](https://github.com/nicmart-dev/linguistnow/wiki/Set-up-OAuth-in-Google-Cloud#configure-to-use-the-client-id-and-secret-in-our-app) you set up.
+
+  * Create key `REACT_APP_API_URL` and set value to deployed Render server without trailing (eg. https://linguistnow.onrender.com). Make sure to remove trailing forward slash.
+
+9. Click the _Deploy to Netlify_ button
 
