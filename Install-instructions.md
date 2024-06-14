@@ -53,6 +53,8 @@ Note: We will start our app after setting up Google credentials below.
 
 ### n8n
 
+#### Install through npm
+
 1. Ensure you have Node.js and npm installed on your system.
 
 2. Install n8n globally.
@@ -67,17 +69,20 @@ Note: We will start our app after setting up Google credentials below.
    n8n start
    ```
 
-4. In the app that opened in your browser, in the first workflow that displays, remove the initial "Trigger node" in an otherwise empty canvas.
 
-5. import n8n workflow configuration from `n8n\Determine_Google_Calendar_availability.json` by clicking the Workflow menu icon > [Import from file](https://docs.n8n.io/courses/level-one/chapter-6).
+#### Configure workflow
 
-6. Notice `Check if busy` node has a warning icon. Double click on it and select _Create new credential_ in _Header Auth_ field:
+1. In the app that opened in your browser, in the first workflow that displays, remove the initial "Trigger node" in an otherwise empty canvas.
+
+2. import n8n workflow configuration from `n8n\Determine_Google_Calendar_availability.json` by clicking the Workflow menu icon > [Import from file](https://docs.n8n.io/courses/level-one/chapter-6).
+
+3. Notice `Check if busy` node has a warning icon. Double click on it and select _Create new credential_ in _Header Auth_ field:
   <img width="200" alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/b9582144-2692-4f90-9b08-a42337af5152">
 
-7. Enter any name such as "Authorization", as value paste in below code, and click _Save_:
+4. Enter any name such as "Authorization", as value paste in below code, and click _Save_:
 `{{ $('Webhook').item.json["headers"]["authorization"] }}`
 
-8. Toggle to activate workflow:
+5. Toggle to activate workflow:
   <img alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/56daf938-f827-4d81-91c4-9b1f7195ba84">
 
 
