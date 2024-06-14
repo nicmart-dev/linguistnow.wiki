@@ -6,7 +6,7 @@ The n8n workflow is deployed on my local NAS on https://n8n.nicmart.synology.me/
 
 Prerequisite: [set up OAuth2](https://github.com/nicmart-dev/linguistnow/wiki/Set-up-OAuth-in-Google-Cloud) in Google Cloud console.
 
-After deployment, clicking _Sign in with Google_ gives error `Error 400: redirect_uri_mismatch`. To fix this, we will need to adjust the consent screen settings.
+We will need to adjust the consent screen settings and credentials to use the production url of our React app eg. https://linguistnow.netlify.app
 
 1. Go to OAuth consent screen https://console.cloud.google.com/apis/credentials/consent
 
