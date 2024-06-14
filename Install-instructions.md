@@ -82,7 +82,7 @@ Note: We will start our app after setting up Google credentials below.
 4. Enter any name such as "Authorization", and as value click _Expression_ (in toggle that appears on field mouse over) paste in below code, and click _Save_:
 `{{ $('Webhook').item.json["headers"]["authorization"] }}`
 
-  <img width="335" alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/dd4abf2e-dd9e-47ff-bc6b-4328d772eb53">
+  <img alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/dd4abf2e-dd9e-47ff-bc6b-4328d772eb53">
 
 
 5. Toggle to activate workflow:
