@@ -1,6 +1,4 @@
-The Node Express `server` folder has been deployed to Render on https://linguistnow.onrender.com/. The React app will be deployed to Netlify.
-
-The n8n workflow is deployed on my local NAS on https://n8n.nicmart.synology.me/
+The Node Express `server` folder has been deployed to Render on https://linguistnow.onrender.com/. The React app to Netlify https://linguistnow.netlify.app/dashboard, and the n8n workflow was deployed on my local NAS on https://n8n.nicmart.synology.me/
 
 # Update OAuth2 configuration to production
 
