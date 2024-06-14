@@ -2,6 +2,31 @@ The Node Express `server` folder has been deployed to Render on https://linguist
 
 The n8n workflow is deployed on my local NAS on https://n8n.nicmart.synology.me/
 
+# Update OAuth2 configuration to production
+
+Prerequisite: [set up OAuth2](https://github.com/nicmart-dev/linguistnow/wiki/Set-up-OAuth-in-Google-Cloud) in Google Cloud console.
+
+After deployment, clicking _Sign in with Google_ gives error `Error 400: redirect_uri_mismatch`. To fix this, we will need to adjust the consent screen settings.
+
+1. Go to OAuth consent screen https://console.cloud.google.com/apis/credentials/consent
+
+2. Click _Edit app_ button
+
+3. Provide relevant information. For example:
+
+  <img alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/84953fff-048b-486b-b426-3f5ec95d6561">
+
+4. Go to credentials screen at https://console.cloud.google.com/apis/credentials and add production URL in _Authorized redirect URIs_, and _Authorized JavaScript origins_ sections, for example below:
+
+  <img width="245" alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/600cb2eb-b70c-471a-8b65-6b017880179a">
+
+
+5. Download updated `oauth2.keys.json`, go to Renders environment variables and edit the secret file, making sure the production url is the first or only one in the list:
+
+  <img width="400" alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/e75ace4e-4686-4508-9b69-c9d63a2126b1">
+
+6. This file content will be set as secret file when we deploy Render below.
+
 # Deploy Node Express server on Render
 
 ## Create web service on Render
@@ -52,6 +77,10 @@ The `.env` variable was copied over to the _Environment_ section on the Render s
 Airtable variables were set per [install instructions](https://github.com/nicmart-dev/linguistnow/wiki/Install-instructions#airtable-database), and the rest from the [example.env](https://github.com/nicmart-dev/linguistnow/blob/main/server/example.env) file.
 
 <img width="291" alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/a5e6a62e-6452-4bcb-a24c-18f0563fecd9">
+
+Then waited 1-2min for Render deployment to complete:
+
+  <img alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/75213d27-578b-49b2-ad45-b498b454c474">
 
 # Deploy n8n
 
@@ -113,11 +142,13 @@ Prerequisite: follow n8n steps to [configure your workflow](https://github.com/n
 7. Click _Add environment variables_ button
 
 8. Create 4 keys below:
-  * Create key `REACT_APP_BASE_URL` and copy value from the `example.env` in the  repo `client` folder
+  * Create key `REACT_APP_BASE_URL` and set value to your published Netlify site. eg. https://linguistnow.netlify.app
 
   * Create keys `REACT_APP_GOOGLE_CLIENT_ID` and `REACT_APP_GOOGLE_CLIENT_SECRET` with values from the [Google OAuth2 credentials](https://github.com/nicmart-dev/linguistnow/wiki/Set-up-OAuth-in-Google-Cloud#configure-to-use-the-client-id-and-secret-in-our-app) you set up.
 
   * Create key `REACT_APP_API_URL` and set value to deployed Render server without trailing (eg. https://linguistnow.onrender.com). Make sure to remove trailing forward slash.
 
 9. Click the _Deploy to Netlify_ button
+
+10. Change app name in your site configuration under https://app.netlify.com/sites and enjoy eg. https://linguistnow.netlify.app/
 
