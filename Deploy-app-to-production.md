@@ -1,8 +1,9 @@
 The Node Express `server` folder has been deployed to Render on https://linguistnow.onrender.com/. The React app will be deployed to Netlify.
 
-# Prepare app for deployment
+# Deploy Node Express server on Render
+## Prepare app for deployment
 
-##  Loading credentials from secret file
+###  Loading credentials from secret file
 
 1. Store the [secret file](https://docs.render.com/configure-environment-variables#secret-files.) on Render
     * Go to your service in Render.
@@ -41,19 +42,52 @@ const oAuth2Client = new OAuth2Client(
 ```
 
 
-# Deploy app
+## Deploy app
 
-## Create web service on Render
+### Create web service on Render
 
 A new [Web Service](https://dashboard.render.com/create?type=web) was created on Render, choosing to _Build and deploy from a Git repository_, and `server` folder on our repo chosen as the [root folder](https://docs.render.com/monorepo-support#root-directory) to deploy from.
 
 <img width="429" alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/ae8f5a75-251d-4b13-87a9-e7528f8f05c8">
 
-## Set environment variables
+### Set environment variables
 
 The `.env` variable was copied over to the _Environment_ section on the Render server, per [this help guide](https://docs.render.com/configure-environment-variables).
 Airtable variables were set per [install instructions](https://github.com/nicmart-dev/linguistnow/wiki/Install-instructions#airtable-database), and the rest from the [example.env](https://github.com/nicmart-dev/linguistnow/blob/main/server/example.env) file.
 
 <img width="291" alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/a5e6a62e-6452-4bcb-a24c-18f0563fecd9">
+
+# Deploy n8n Docker container on NAS
+
+Deploying [n8n docker image](https://registry.hub.docker.com/r/n8nio/n8n/) to local NAS was chosen as I already own a Synology DS214play, so running n8n at no additional cost.
+After installing the image, [configured the container](https://mariushosting.com/how-to-install-n8n-on-your-synology-nas/) adding port `5442` to Synology [firewall rules](https://kb.synology.com/en-nz/DSM/help/DSM/AdminCenter/connection_security_firewall?version=7) so n8n could access the PostgreSQL db.
+
+<details>
+  <summary>Why not Heroku?</summary>
+
+As it costs $7 per month for web plan (basic dynos) and $5 for Heroku Postgres addon.
+
+That said it's [officially supported](https://docs.n8n.io/hosting/installation/server-setups/heroku/) by n8n with a 1-click [Deploy to Heroku](https://dashboard.heroku.com/new?template=https://github.com/n8n-io/n8n-heroku/tree/main) template that creates a Docker image.
+</details>
+
+<details>
+  <summary>Why not using Render?</summary>
+
+Render is not officially supported by n8n unlike Heroku. Also, even though there is a [docker blueprint](https://github.com/ready4mars/n8n-render) that can be imported to Render, deploying it requires a $7/month minimum plan to deploy the Docker image, so more expensive than Heroku.
+
+</details>
+
+<details>
+  <summary>Why not directly deploy n8n in the cloud?</summary>
+
+Because it costs a minimum of €20 a month https://n8n.io/pricing/
+
+</details>
+
+
+
+
+
+
 
 
