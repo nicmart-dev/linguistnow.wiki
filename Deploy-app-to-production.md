@@ -60,7 +60,7 @@ Airtable variables were set per [install instructions](https://github.com/nicmar
 # Deploy n8n Docker container on NAS
 
 Deploying [n8n docker image](https://registry.hub.docker.com/r/n8nio/n8n/) to local NAS was chosen as I already own a Synology DS214play, so running n8n at no additional cost.
-After installing the image, [configured the container](https://mariushosting.com/how-to-install-n8n-on-your-synology-nas/) adding port `5442` to Synology [firewall rules](https://kb.synology.com/en-nz/DSM/help/DSM/AdminCenter/connection_security_firewall?version=7) so n8n could access the PostgreSQL db.
+After installing the image, [configured the container](https://mariushosting.com/how-to-install-n8n-on-your-synology-nas/) and added [Synology firewall rules](https://mariushosting.com/synology-how-to-correctly-set-up-firewall-on-dsm-7/#:~:text=RULE%206) so n8n could access the PostgreSQL db.
 
 <details>
   <summary>Why not Heroku?</summary>
