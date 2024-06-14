@@ -5,19 +5,19 @@ The n8n workflow is deployed on my local NAS on https://n8n.nicmart.synology.me/
 # Deploy Node Express server on Render
 ## Prepare app for deployment
 
+
+
+
 ###  Loading credentials from secret file
 
-1. Store the [secret file](https://docs.render.com/configure-environment-variables#secret-files.) on Render
-    * Go to your service in Render.
-    * Click on the Environment tab.
-    * In the Secret Files section, add your oauth2.keys.json file.
+Added the `oauth2.keys.json` file as [secret file](https://docs.render.com/configure-environment-variables#secret-files.) on Render
 
-  <img width="319" alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/d98db459-e290-4e4b-81f1-36b8f0ecdbe8">
+<img width="319" alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/d98db459-e290-4e4b-81f1-36b8f0ecdbe8">
 
+Render mounts secret files into a special directory at runtime `/etc/secrets`. To access this directory when deployed, and a different one when running locally, here's how the `authController.js` code was [adjusted](https://github.com/nicmart-dev/linguistnow/commit/35a082a46719779abecc5998f6fdd8749fe0ff98) to read the oauth2.keys.json file from those different paths.
 
-2. Access the Secret File in Your Code
-
-Render mounts secret files into a special directory at runtime `/etc/secrets`. To access this directory when deployed but the different ones when running locally, here's how the `authController.js` code was [adjusted](https://github.com/nicmart-dev/linguistnow/commit/35a082a46719779abecc5998f6fdd8749fe0ff98) to read the oauth2.keys.json file from those different paths.
+<details>
+  <summary>Click to show code</summary>
 
 ```js 
 const fs = require('fs');
@@ -42,6 +42,9 @@ const oAuth2Client = new OAuth2Client(
     keys.web.redirect_uris[0]
 );
 ```
+</details>
+
+
 
 
 ## Deploy app
