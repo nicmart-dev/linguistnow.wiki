@@ -11,6 +11,7 @@ You can login to https://linguistnow.netlify.app/ and use test accounts below:
 * Linguist: `PokemonTest784@gmail.com`
 * PM:  `pokemontest525@gmail.com`
 * Password for both: `!PokemonTest1$`
+
 Note: Don't mind the Google warnings during sign-in, app approval is still in progress.
 
 
