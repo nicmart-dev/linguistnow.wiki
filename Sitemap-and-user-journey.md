@@ -6,6 +6,12 @@
 4. Application checks live for available time slots on selected calendars.
 5. Application filters users based on availability and returns the list of available users for the project.
 
+Note: you can use test accounts below:
+* Linguist: `PokemonTest784@gmail.com`
+* PM:  `pokemontest525@gmail.com`
+* Password for both: `!PokemonTest1$`
+
+
 # Site map with screenshots
 - Login
   <details>
