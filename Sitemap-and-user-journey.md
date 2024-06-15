@@ -6,7 +6,7 @@
 4. Application checks live for available time slots on selected calendars.
 5. Application filters users based on availability and returns the list of available users for the project.
 
-Note: you can use test accounts below:
+Note: you can login to https://linguistnow.netlify.app/ and use test accounts below:
 * Linguist: `PokemonTest784@gmail.com`
 * PM:  `pokemontest525@gmail.com`
 * Password for both: `!PokemonTest1$`
