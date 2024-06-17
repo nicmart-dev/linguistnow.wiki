@@ -6,6 +6,8 @@
 4. Application checks live for available time slots on selected calendars.
 5. Application filters users based on availability and returns the list of available users for the project.
 
+<img width="700" alt="image" src="https://github.com/nicmart-dev/linguistnow/assets/10499747/5b1feab5-73e8-4303-92e6-a589fe8dea07">
+
 # Live sandbox
 You can login to https://linguistnow.netlify.app/ and use test accounts below:
 * Linguist: `PokemonTest784@gmail.com`
