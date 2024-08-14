@@ -1,8 +1,8 @@
 # 1. Overview
 The app is using n8n, an open-source workflow automation tool, to determine linguist availability against Google Calendar API. 
-It is using [n8n](https://www.npmjs.com/package/n8n) npm library. 
+It is using [n8n](https://www.npmjs.com/package/n8n) npm library which is currently [deployed](https://github.com/nicmart-dev/linguistnow/wiki/Deploy-app-to-production#deploy-n8n) to a Docker container on Synology NAS. 
 
-After [install](https://github.com/nicmart-dev/linguistnow/wiki/Install-instructions#n8n), workflow can be managed through UI at http://localhost:5678 per Express server [env](https://github.com/nicmart-dev/linguistnow/blob/9c05725fe67713061450e9e88849b0f4a76b0889/server/example.env#L9) variable.
+If you do a local [install](https://github.com/nicmart-dev/linguistnow/wiki/Install-instructions#n8n), workflow can be managed through UI at http://localhost:5678 per Express server [env](https://github.com/nicmart-dev/linguistnow/blob/9c05725fe67713061450e9e88849b0f4a76b0889/server/example.env#L9) variable.
 
 
 ## Why n8n?
